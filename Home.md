@@ -26,3 +26,7 @@ https://feathericons.com/
 etc...
 - - -
 [git 그래픽으로 배우기](https://learngitbranching.js.org/)  
+
+공모전 
+- - -
+http://www.seoulhackathon.org/  
