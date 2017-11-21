@@ -19,6 +19,7 @@ http://blog.naver.com/gi_balja/221125434752 - 2016년 가장 인기있었던 코
 [frontend 세부 내용](http://frontendchecklist.com/)  
 https://www.codeonweb.com/#/  
 https://www.slideshare.net/KennethCeyer/gdg-devfest-2017-seoul-82177288  
+https://besuccess.com/2015/01/kimsoobo-it-world/  
 
 icon  
 - - -
