@@ -20,6 +20,7 @@ http://blog.naver.com/gi_balja/221125434752 - 2016년 가장 인기있었던 코
 https://www.codeonweb.com/#/  
 https://www.slideshare.net/KennethCeyer/gdg-devfest-2017-seoul-82177288  
 https://besuccess.com/2015/01/kimsoobo-it-world/  
+[프런트엔드_cheatSheet](https://joshua1988.github.io/web-development/translation/front-end-cheat-sheets/)
 
 icon  
 - - -
