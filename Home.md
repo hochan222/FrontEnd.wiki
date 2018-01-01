@@ -27,6 +27,8 @@ https://besuccess.com/2015/01/kimsoobo-it-world/
 [깃플](http://tech.gitple.io/2017/11/30/gitple-techstack-frontend-md/)  
 [react 30days](https://github.com/fullstackreact/30-days-of-react)  
 https://scotch.io/  
+https://dico.me/149  
+
 
 
 icon/css
