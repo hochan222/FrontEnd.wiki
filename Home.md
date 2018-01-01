@@ -35,6 +35,7 @@ http://griddy.io/
 http://yoksel.github.io/flex-cheatsheet/#flex-direction  
 https://speckyboy.com/top-50-css-2018/  
 https://teamtreehouse.com/  
+https://www.codewars.com/ - 알고리즘  
 
 
 
