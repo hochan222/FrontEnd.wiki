@@ -29,6 +29,8 @@ https://besuccess.com/2015/01/kimsoobo-it-world/
 https://scotch.io/  
 https://dico.me/149  
 http://griddy.io/  
+http://yoksel.github.io/flex-cheatsheet/#flex-direction  
+
 
 
 
