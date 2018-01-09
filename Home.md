@@ -1,8 +1,3 @@
-https://weex.apache.org/ -알리바바 지원 안드로이드 스위프트 같은거라는데?  
-Weex는 알리바바에서 지원하고 있는 모바일앱 프레임워크입니다. Vue.js와 함께 사용이 가능하며, Ionic이나 React Native보다 상대적으로 러닝 커브가 짧은 편입니다.  
-
-또한 HTML, CSS, JavaScript를 사용하여 안드로이드와 아이폰에 대응되는 앱을 동시에 제작할 수 있습니다.
-
 Coding Free(learn)
 - - -
 https://codepen.io/bexcellenting/pen/MavqOB  
