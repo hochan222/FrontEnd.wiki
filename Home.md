@@ -8,30 +8,6 @@ https://bootstrapstudio.io/
 >https://bootstrap.build/  
 
 
-Book
-- - - 
-[스텝 바이 스텝 워드프레스 테마 쉽게 만들기: 부트스트랩 3와 언더스코어스를 사 ...](https://books.google.co.kr/books?id=AcQuCgAAQBAJ&pg=PA168&lpg=PA168&dq=%EB%B6%80%EC%8A%A4%ED%8A%B8+%ED%8A%B8%EB%9E%A9&source=bl&ots=YewjxOxNrK&sig=TvjxipISc3RXLwMRLx0D98ZOcOA&hl=ko&sa=X&ved=0ahUKEwiOsteF2anXAhUHLpQKHUkNCWAQ6AEIOzAE#v=onepage&q=%EB%B6%80%EC%8A%A4%ED%8A%B8%20%ED%8A%B8%EB%9E%A9&f=false)  
-
-info
-- - -
-http://blog.naver.com/gi_balja/221125434752 - 2016년 가장 인기있었던 코드펜 UI / UX 100가지  
-[부트스트랩 시작하기](http://bootstrapk.com/getting-started/)  
-[w3schools.com](https://www.w3schools.com/bootstrap/default.asp)  
-[frontend 세부 내용](http://frontendchecklist.com/)  
-https://www.codeonweb.com/#/  
-https://www.slideshare.net/KennethCeyer/gdg-devfest-2017-seoul-82177288  
-https://besuccess.com/2015/01/kimsoobo-it-world/  
-[프런트엔드_cheatSheet](https://joshua1988.github.io/web-development/translation/front-end-cheat-sheets/)
-[깃플](http://tech.gitple.io/2017/11/30/gitple-techstack-frontend-md/)  
-[react 30days](https://github.com/fullstackreact/30-days-of-react)  
-https://scotch.io/  
-https://dico.me/149  
-http://griddy.io/  
-http://yoksel.github.io/flex-cheatsheet/#flex-direction  
-https://speckyboy.com/top-50-css-2018/  
-https://teamtreehouse.com/  
-https://www.codewars.com/ - 알고리즘  
-
 
 
 
